@@ -2,36 +2,156 @@
 
 <p>(ENGLISH - German version found below / Deutsche Version im Folgenden)<br></p>
 
-<h2>QuickWhisper Keyboard</h2>
+<h2>1. Controller</h2>
 
-<p>QuickWhisper Keyboard is a dictation keyboard for iOS. When you dictate, your microphone audio is streamed live to the transcription provider you selected in the companion app (Mistral, OpenAI, or a custom OpenAI-compatible HTTPS endpoint you entered yourself). Audio is processed in memory only: it is never written to disk, never logged, and never sent anywhere other than the provider endpoint you configured. A local dead-man's switch stops the microphone within 2.5 seconds if the keyboard is suspended or stalls, and an orange indicator is visible in the keyboard panel whenever the microphone is active.</p>
+<p>The controller within the meaning of the General Data Protection Regulation (GDPR) for the app "QuickWhisper Keyboard" and for this website is:</p>
 
-<p>Dictated text lives in memory while you dictate and is inserted into the host app's text field (or discarded if focus moved). It is never written to system logs or stored on device, and — like the audio — is sent only to your selected provider, additionally for the optional cleanup step via that provider's chat endpoint.</p>
+<p>Christian Brüggemann<br>
+mail@cbruegg.com<br>
+Germany</p>
 
-<p>Your provider API key is stored in the iOS Keychain, shared with the keyboard extension via an App Group. It is sent only to the provider endpoint it belongs to (as an HTTP Bearer token) and never enters the keyboard's web content. Keys are never synced, logged, or shared.</p>
+<p>Contact for all data protection matters: mail@cbruegg.com</p>
 
-<p>QuickWhisper does not use analytics, telemetry, advertising, or tracking SDKs; it has no accounts or sign-in; it collects no device identifiers; and it does not sell or share data with third parties for their own purposes. The developer operates no servers — all processing happens directly between your device and your chosen provider under your own API key, and that provider's own privacy policy applies to that processing.</p>
+<h2>2. Scope</h2>
 
-<p>iOS keyboards require "Allow Full Access" to use the microphone and network; QuickWhisper needs both for dictation and requests no other extended capabilities. The app is not directed at children under 13 and does not knowingly collect data from them.</p>
+<p>This policy describes how personal data is processed when you use the iOS app QuickWhisper Keyboard (a dictation keyboard with a companion settings app) and when you visit this website.</p>
+
+<h2>3. Data processing in the app</h2>
+
+<h3>3.1 Dictation audio and transcribed text</h3>
+
+<p>When you dictate, the keyboard records audio from your microphone. The audio is held in the device's memory only and is streamed live, over an encrypted connection, to the transcription provider you have selected in the companion app (Mistral, OpenAI, or a custom endpoint you entered yourself). The transcription is returned to the app and inserted into the text field of the app you are dictating into.</p>
+
+<p>Purpose: providing the dictation function you requested. Legal basis: Art. 6(1)(b) GDPR (processing necessary for the performance of a service requested by you). You initiate each dictation yourself and choose the provider; no audio is transmitted without your action.</p>
+
+<p>The audio and the transcribed text are not written to disk or to system logs on your device and are deleted from memory when the dictation ends. The controller operates no servers and never receives your audio or transcripts.</p>
+
+<h3>3.2 Optional text cleanup</h3>
+
+<p>If you enable the optional cleanup step, the transcribed text is additionally sent to the chat endpoint of your selected provider for reformulation. Purpose and legal basis correspond to section 3.1; the step is optional and can be disabled at any time.</p>
+
+<h3>3.3 API key</h3>
+
+<p>The API key you enter is stored in the iOS keychain (the system's encrypted credential store) and is sent exclusively to the endpoint of the provider it belongs to, in order to authenticate your requests. It is not transmitted to the controller and is not used for any other purpose. Legal basis: Art. 6(1)(b) GDPR.</p>
+
+<h3>3.4 What the app does not do</h3>
+
+<p>The app contains no analytics, advertising or tracking components, creates no user accounts, and collects no device identifiers. The controller processes no usage data, diagnostic data or crash reports.</p>
+
+<h2>4. Recipients and transfers to third countries</h2>
+
+<p>Your audio and transcribed text are transmitted directly from your device to the provider you selected; the controller does not receive them. The provider processes the data under its own privacy policy and terms:</p>
+
+<ul>
+<li><strong>Mistral</strong> (Mistral AI): the app uses Mistral's European endpoint (api.eu.mistral.ai); processing takes place in the European Union.</li>
+<li><strong>OpenAI</strong> (OpenAI, L.L.C., USA): processing may take place in the United States or other third countries. The transfer relies on the safeguards provided by OpenAI (e.g. the EU-US Data Privacy Framework or Standard Contractual Clauses); details can be found in OpenAI's privacy policy.</li>
+<li><strong>Custom endpoints</strong>: where you configure your own endpoint, you are responsible for the choice of recipient and for the applicable data protection terms.</li>
+</ul>
+
+<h2>5. Retention</h2>
+
+<p>Audio and transcribed text exist only in memory during dictation and are deleted when it ends. Your API key remains in the iOS keychain until you delete it in the app or uninstall the app. Data held by your chosen provider is subject to that provider's retention rules. E-mail correspondence with the controller is retained for the duration of the statutory retention periods.</p>
+
+<h2>6. Your rights</h2>
+
+<p>Under the GDPR you have the right of access (Art. 15), rectification (Art. 16), erasure (Art. 17), restriction of processing (Art. 18), data portability (Art. 20) and objection (Art. 21). Where processing is based on consent, you may withdraw it at any time with effect for the future (Art. 7(3)). To exercise your rights, contact mail@cbruegg.com. Because the controller holds no copy of your audio or transcripts, erasure of provider-side data must be requested from the provider directly.</p>
+
+<h2>7. Right to lodge a complaint</h2>
+
+<p>You have the right to lodge a complaint with a data protection supervisory authority (Art. 77 GDPR). The authority responsible for the controller is: Landesbeauftragte für Datenschutz und Informationsfreiheit Nordrhein-Westfalen (LDI NRW), Kavalleriestraße 2-4, 40213 Düsseldorf, Germany, poststelle@ldi.nrw.de.</p>
+
+<h2>8. Automated decision-making</h2>
+
+<p>No automated decision-making including profiling within the meaning of Art. 22 GDPR takes place.</p>
+
+<h2>9. This website</h2>
+
+<p>This website is static and uses no cookies and no analytics. It is hosted by GitHub Pages (GitHub, Inc., USA); when you visit, GitHub may process your IP address in server log files in order to deliver the page and ensure security. Please see GitHub's privacy policy for details.</p>
+
+<h2>10. Children</h2>
+
+<p>The app is not directed at children under 13 years of age, and no data from children is knowingly collected.</p>
+
+<h2>11. Changes</h2>
+
+<p>The controller may update this policy when the app or legal requirements change. The current version is always published on this page.</p>
 
 <p>Last updated: December 27, 2026.</p>
 
-<p>The developer can be reached at: <br><br>Christian Brüggemann<br>mail@cbruegg.com</p>
-
 <p>(GERMAN / DEUTSCH)<br></p>
 
-<h2>QuickWhisper Keyboard</h2>
+<h2>1. Verantwortlicher</h2>
 
-<p>QuickWhisper Keyboard ist eine Diktier-Tastatur für iOS. Beim Diktieren wird dein Mikrofon-Audio live an den von dir in der Begleit-App ausgewählten Transkriptions-Anbieter gestreamt (Mistral, OpenAI oder ein selbst eingetragener OpenAI-kompatibler HTTPS-Endpunkt). Audio wird nur im Arbeitsspeicher verarbeitet: es wird niemals auf die Festplatte geschrieben, niemals protokolliert und niemals an einen anderen Ort als den von dir konfigurierten Anbieter-Endpunkt gesendet. Ein lokaler Dead-Man's-Schalter stoppt das Mikrofon innerhalb von 2,5 Sekunden, wenn die Tastatur suspendiert wird oder hängt; ein oranges Symbol in der Tastatur-Leiste zeigt an, wann das Mikrofon aktiv ist.</p>
+<p>Verantwortlicher im Sinne der Datenschutz-Grundverordnung (DSGVO) für die App „QuickWhisper Keyboard" und für diese Website ist:</p>
 
-<p>Diktierter Text bleibt während des Diktierens im Arbeitsspeicher und wird in das Textfeld der Host-App eingefügt (oder verworfen, wenn der Fokus gewechselt hat). Er wird niemals in System-Logs geschrieben oder auf dem Gerät gespeichert und wird — wie das Audio — nur an den ausgewählten Anbieter gesendet, zusätzlich für den optionalen Bereinigungsschritt über dessen Chat-Endpunkt.</p>
+<p>Christian Brüggemann<br>
+mail@cbruegg.com<br>
+Deutschland</p>
 
-<p>Dein Anbieter-API-Schlüssel wird im iOS-Schlüsselbund gespeichert und über eine App Group mit der Tastatur-Erweiterung geteilt. Er wird nur an den zugehörigen Anbieter-Endpunkt gesendet (als HTTP-Bearer-Token) und gelangt niemals in den Web-Inhalt der Tastatur. Schlüssel werden niemals synchronisiert, protokolliert oder weitergegeben.</p>
+<p>Kontakt für alle datenschutzrechtlichen Angelegenheiten: mail@cbruegg.com</p>
 
-<p>QuickWhisper verwendet keine Analyse-, Telemetrie-, Werbe- oder Tracking-SDKs; es gibt keine Konten oder Anmeldung; es werden keine Geräte-IDs erhoben; und Daten werden nicht an Dritte verkauft oder für deren eigene Zwecke weitergegeben. Der Entwickler betreibt keine Server — die gesamte Verarbeitung erfolgt direkt zwischen deinem Gerät und dem von dir gewählten Anbieter unter deinem eigenen API-Schlüssel; es gilt die Datenschutzerklärung des jeweiligen Anbieters.</p>
+<h2>2. Geltungsbereich</h2>
 
-<p>iOS-Tastaturen benötigen „Vollzugriff" (Allow Full Access), um Mikrofon und Netzwerk zu nutzen; QuickWhisper benötigt beides fürs Diktieren und fordert keine weiteren erweiterten Berechtigungen an. Die App richtet sich nicht an Kinder unter 13 Jahren und erhebt wissentlich keine Daten von ihnen.</p>
+<p>Diese Datenschutzerklärung beschreibt, wie personenbezogene Daten bei der Nutzung der iOS-App QuickWhisper Keyboard (eine Diktier-Tastatur mit begleitender Einstellungs-App) und beim Besuch dieser Website verarbeitet werden.</p>
 
-<p>Zuletzt aktualisiert: 27. Dezember 2026.</p>
+<h2>3. Datenverarbeitung in der App</h2>
 
-<p>Der Entwickler ist erreichbar unter: <br><br>Christian Brüggemann<br>mail@cbruegg.com</p>
+<h3>3.1 Diktat-Audio und transkribierter Text</h3>
+
+<p>Wenn Sie diktieren, nimmt die Tastatur Audio über Ihr Mikrofon auf. Das Audio wird ausschließlich im Arbeitsspeicher des Geräts gehalten und live über eine verschlüsselte Verbindung an den von Ihnen in der Begleit-App ausgewählten Transkriptionsanbieter gestreamt (Mistral, OpenAI oder ein von Ihnen selbst eingetragener Endpunkt). Die Transkription wird an die App zurückgegeben und in das Textfeld der App eingefügt, in die Sie diktieren.</p>
+
+<p>Zweck: Bereitstellung der von Ihnen angeforderten Diktierfunktion. Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO (Verarbeitung zur Erfüllung einer von Ihnen angeforderten Leistung). Sie lösen jede Diktieraufnahme selbst aus und wählen den Anbieter; ohne Ihre Handlung werden keine Audiodaten übertragen.</p>
+
+<p>Audio und transkribierter Text werden auf dem Gerät weder auf die Festplatte noch in System-Logs geschrieben und mit Ende des Diktats aus dem Arbeitsspeicher gelöscht. Der Verantwortliche betreibt keine Server und erhält Ihre Audioaufnahmen oder Transkripte niemals.</p>
+
+<h3>3.2 Optionale Textbereinigung</h3>
+
+<p>Wenn Sie den optionalen Bereinigungsschritt aktivieren, wird der transkribierte Text zusätzlich an den Chat-Endpunkt Ihres ausgewählten Anbieters zur Umformulierung gesendet. Zweck und Rechtsgrundlage entsprechen Ziffer 3.1; der Schritt ist optional und jederzeit deaktivierbar.</p>
+
+<h3>3.3 API-Schlüssel</h3>
+
+<p>Der von Ihnen eingegebene API-Schlüssel wird im iOS-Schlüsselbund (dem verschlüsselten Credential-Speicher des Systems) gespeichert und ausschließlich an den Endpunkt des zugehörigen Anbieters gesendet, um Ihre Anfragen zu authentifizieren. Er wird nicht an den Verantwortlichen übertragen und zu keinem anderen Zweck verwendet. Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO.</p>
+
+<h3>3.4 Was die App nicht tut</h3>
+
+<p>Die App enthält keine Analyse-, Werbe- oder Tracking-Komponenten, legt keine Benutzerkonten an und erhebt keine Gerätekennungen. Der Verantwortliche verarbeitet keine Nutzungs-, Diagnose- oder Absturzdaten.</p>
+
+<h2>4. Empfänger und Übermittlungen in Drittländer</h2>
+
+<p>Ihr Audio und Ihre Transkripte werden direkt von Ihrem Gerät an den von Ihnen ausgewählten Anbieter übermittelt; der Verantwortliche erhält sie nicht. Der Anbieter verarbeitet die Daten nach seiner eigenen Datenschutzerklärung und seinen Bedingungen:</p>
+
+<ul>
+<li><strong>Mistral</strong> (Mistral AI): Die App verwendet den europäischen Endpunkt von Mistral (api.eu.mistral.ai); die Verarbeitung erfolgt in der Europäischen Union.</li>
+<li><strong>OpenAI</strong> (OpenAI, L.L.C., USA): Die Verarbeitung kann in den USA oder anderen Drittländern erfolgen. Die Übermittlung stützt sich auf die von OpenAI bereitgestellten Garantien (z. B. EU-US Data Privacy Framework oder Standardvertragsklauseln); Einzelheiten entnehmen Sie der Datenschutzerklärung von OpenAI.</li>
+<li><strong>Eigene Endpunkte</strong>: Soweit Sie einen eigenen Endpunkt konfigurieren, verantworten Sie die Wahl des Empfängers und die geltenden Datenschutzbedingungen selbst.</li>
+</ul>
+
+<h2>5. Speicherdauer</h2>
+
+<p>Audio und transkribierter Text existieren nur während des Diktats im Arbeitsspeicher und werden mit dessen Ende gelöscht. Ihr API-Schlüssel verbleibt im iOS-Schlüsselbund, bis Sie ihn in der App löschen oder die App deinstallieren. Die beim gewählten Anbieter gespeicherten Daten unterliegen dessen Aufbewahrungsregeln. E-Mail-Korrespondenz mit dem Verantwortlichen wird für die Dauer der gesetzlichen Aufbewahrungsfristen gespeichert.</p>
+
+<h2>6. Ihre Rechte</h2>
+
+<p>Nach der DSGVO haben Sie das Recht auf Auskunft (Art. 15), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch (Art. 21). Soweit die Verarbeitung auf einer Einwilligung beruht, können Sie diese jederzeit mit Wirkung für die Zukunft widerrufen (Art. 7 Abs. 3). Zur Ausübung Ihrer Rechte wenden Sie sich an mail@cbruegg.com. Da der Verantwortliche keine Kopien Ihrer Audioaufnahmen oder Transkripte hält, müssen Sie die Löschung anbieterseitiger Daten direkt beim Anbieter verlangen.</p>
+
+<h2>7. Beschwerderecht</h2>
+
+<p>Sie haben das Recht, sich bei einer Datenschutz-Aufsichtsbehörde zu beschweren (Art. 77 DSGVO). Für den Verantwortlichen zuständig ist: Landesbeauftragte für Datenschutz und Informationsfreiheit Nordrhein-Westfalen (LDI NRW), Kavalleriestraße 2-4, 40213 Düsseldorf, poststelle@ldi.nrw.de.</p>
+
+<h2>8. Automatisierte Entscheidungen</h2>
+
+<p>Eine automatisierte Entscheidungsfindung einschließlich Profiling gemäß Art. 22 DSGVO findet nicht statt.</p>
+
+<h2>9. Diese Website</h2>
+
+<p>Diese Website ist statisch und verwendet keine Cookies und keine Analysewerkzeuge. Sie wird über GitHub Pages (GitHub, Inc., USA) bereitgestellt; beim Besuch kann GitHub Ihre IP-Adresse in Server-Logdateien verarbeiten, um die Seite auszuliefern und die Sicherheit zu gewährleisten. Einzelheiten entnehmen Sie der Datenschutzerklärung von GitHub.</p>
+
+<h2>10. Kinder</h2>
+
+<p>Die App richtet sich nicht an Kinder unter 13 Jahren; es werden wissentlich keine Daten von Kindern erhoben.</p>
+
+<h2>11. Änderungen</h2>
+
+<p>Der Verantwortliche kann diese Erklärung anpassen, wenn sich die App oder die Rechtslage ändert. Die aktuelle Version wird stets auf dieser Seite veröffentlicht.</p>
+
+<p>Stand: 27. Dezember 2026.</p>
